@@ -1,0 +1,7 @@
+{
+  "name": "Boxing Masterclass: Basic to Pro",
+  "description": "A comprehensive boxing training platform featuring visual punch diagrams, AI-powered workout plans, movement drills, and weight loss strategies.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
